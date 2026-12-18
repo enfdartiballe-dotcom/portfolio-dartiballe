@@ -1,0 +1,17 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Portfólio Dartiballe — Morgana Lorena Dartiballe</title>
+<style>body{font-family:Georgia,serif;background:#101418;color:#eee;margin:0;padding:24px}main{max-width:960px;margin:auto}section{background:#171d23;border:1px solid #2b3642;border-radius:16px;padding:20px;margin:18px 0}a{color:#d8b36a}small{color:#b9c4ce}.sig{position:fixed;right:16px;bottom:12px;font-style:italic;color:#d8b36a}details{margin-top:10px}</style></head>
+<body><main><h1>Portfólio Dartiballe</h1>
+<p><small>Autoria e ideia conceitual: Morgana Lorena Dartiballe. Cada instrumento explica o que é, para que serve, entradas, saídas, limites, automação, selo humano e acoplamento por IA. Compatibilidade arquitetural não é integração implementada: o status de cada um está declarado, sem declarar capacidade não testada.</small></p>
+<div id="lista"></div>
+<section><h2>Contrato para IA</h2><p>Arquivo estruturado com finalidade, problema, entradas, operações, saídas, limites, validação, acionamento e integração de cada instrumento.</p><p><a href="contratos.json">contratos.json</a></p></section>
+</main><div class="sig">Morgana Lorena Dartiballe</div>
+<script>
+const I=[
+['Porta Dartiballe','https://enfdartiballe-dotcom.github.io/porta-dartiballe/','Admissibilidade de atos de IA: aprovar, restringir, bloquear, revisão humana. Impede veto compensado por score. Automático no claro, humano na divergência. IA: web utilizável, API não implementada.'],
+['Piloto I_RUM-E','https://enfdartiballe-dotcom.github.io/piloto-irum/','Auditoria de sinal epidemiológico, limiar 0,98, salvaguardas PHEIC/Grant/infodemia. Limite: escores digitados, sem dado OMS ao vivo.'],
+['Lente da Continuidade','https://enfdartiballe-dotcom.github.io/lente-continuidade/','Gramática de continuidade: o que forma junta, onde rompe, onde sustenta, onde cessa. Indeterminado sobe para selo humano.'],
+['Leitor de Biomas Brasileiros','https://enfdartiballe-dotcom.github.io/leitor-biomas-brasileiros/','Continuidade territorial específica por bioma. Versão publicada fraca, v2 local aguardando feedback da autora.'],
+['Lente Policrise','https://enfdartiballe-dotcom.github.io/lente-policrise/','Guarda-chuva geral, não estratificada em um território. Junta-mãe, ausência de conexão, indeterminado.'],
+['Sistema Dartiballe 3D','https://enfdartiballe-dotcom.github.io/sistema-dartiballe-3d/','Sistema inteiro multicamada para ver e corrigir. Protótipo, não geometria selada.']];
+lista.innerHTML=I.map(([n,u,d])=>`<section><h2><a href="${u}">${n}</a></h2><p>${d}</p><details><summary>Como usar / limites / IA</summary><p><small>Uso humano direto no link. Uso por IA hoje: navegador e leitura do contrato estruturado; API e execução validada só onde declarado implementado. Automação no claro, validação humana na divergência e no indeterminado.</small></p></details></section>`).join('');
+</script></body></html>
